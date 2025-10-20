@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>服务对接｜武汉孔望知家礼联科技有限公司</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-title">武汉孔望知家礼联科技有限公司</div>
+        <div class="brand-sub">红白事一站式 B to C 服务平台</div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="services.html" class="active">服务对接</a>
+        <a href="forum.html">咨询论坛</a>
+        <a href="help.html">帮助中心</a>
+        <a href="user.html">用户中心</a>
+        <a href="vendor.html" class="cta">服务商入驻</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>服务对接</h1>
+      <div class="tabs" id="service-tabs">
+        <button class="tab is-active" data-tab="wedding" aria-selected="true">婚庆</button>
+        <button class="tab" data-tab="funeral" aria-selected="false">丧葬</button>
+      </div>
+      <div class="tab-panels">
+        <div class="panel" data-panel="wedding">
+          <div class="filters">
+            <div>
+              <label>地区</label>
+              <select>
+                <option>武汉市</option>
+                <option>黄石市</option>
+                <option>襄阳市</option>
+              </select>
+            </div>
+            <div>
+              <label>预算</label>
+              <select>
+                <option>5万以内</option>
+                <option>5-10万</option>
+                <option>10万以上</option>
+              </select>
+            </div>
+            <div>
+              <label>服务类型</label>
+              <select>
+                <option>策划</option>
+                <option>场地</option>
+                <option>摄影摄像</option>
+              </select>
+            </div>
+          </div>
+          <div class="list" style="margin-top:12px">
+            <div class="item">
+              <strong>花海婚礼策划</strong>
+              <div>简介：轻奢风方案｜过往案例 32</div>
+              <div>评分：4.8｜预算：8-12万</div>
+              <div style="margin-top:8px">
+                <a class="btn primary" href="#">一键咨询</a>
+              </div>
+            </div>
+            <div class="item">
+              <strong>江畔宴会中心</strong>
+              <div>简介：可容纳 30-60 桌｜江景场地</div>
+              <div>评分：4.6｜预算：5-10万</div>
+              <div style="margin-top:8px">
+                <a class="btn primary" href="#">一键咨询</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="funeral" style="display:none">
+          <div class="filters">
+            <div>
+              <label>地区</label>
+              <select>
+                <option>武汉市</option>
+                <option>黄石市</option>
+                <option>襄阳市</option>
+              </select>
+            </div>
+            <div>
+              <label>预算</label>
+              <select>
+                <option>1万以内</option>
+                <option>1-3万</option>
+                <option>3万以上</option>
+              </select>
+            </div>
+            <div>
+              <label>服务类型</label>
+              <select>
+                <option>遗体接运</option>
+                <option>悼念仪式</option>
+                <option>墓地选购</option>
+              </select>
+            </div>
+          </div>
+          <div class="list" style="margin-top:12px">
+            <div class="item">
+              <strong>安仪礼仪服务</strong>
+              <div>简介：合规资质｜一站式流程安排</div>
+              <div>评分：4.9｜预算：1-3万</div>
+              <div style="margin-top:8px">
+                <a class="btn primary" href="#">一键咨询</a>
+              </div>
+            </div>
+            <div class="item">
+              <strong>松柏陵园顾问</strong>
+              <div>简介：陵园选购指导｜传统文化尊重</div>
+              <div>评分：4.7｜预算：3万以上</div>
+              <div style="margin-top:8px">
+                <a class="btn primary" href="#">一键咨询</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> 武汉孔望知家礼联科技有限公司</div>
+      <div class="footer-links">
+        <a href="help.html">帮助中心</a>
+        <a href="vendor.html">服务商入驻</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/ui.js"></script>
+  <script>
+    UI.onReady(function(){
+      UI.initTabs('#service-tabs');
+      var hash = location.hash.replace('#','');
+      if(hash === 'funeral' || hash === 'wedding'){
+        var tabBtn = document.querySelector('[data-tab="'+hash+'"]');
+        tabBtn && tabBtn.click();
+      }
+      var yearEl = document.getElementById('year');
+      if(yearEl){ yearEl.textContent = new Date().getFullYear(); }
+    });
+  </script>
+</body>
+</html>
+
+

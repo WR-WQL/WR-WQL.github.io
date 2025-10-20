@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>帮助中心｜武汉孔望知家礼联科技有限公司</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-title">武汉孔望知家礼联科技有限公司</div>
+        <div class="brand-sub">红白事一站式 B to C 服务平台</div>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="services.html">服务对接</a>
+        <a href="forum.html">咨询论坛</a>
+        <a href="help.html" class="active">帮助中心</a>
+        <a href="user.html">用户中心</a>
+        <a href="vendor.html" class="cta">服务商入驻</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>常见问题</h1>
+      <div class="list">
+        <div class="item">
+          <strong>如何保障服务商资质？</strong>
+          <div>我们对服务商进行资质审核（营业执照、从业许可、过往案例与口碑），并进行持续评价与抽检。</div>
+        </div>
+        <div class="item">
+          <strong>价格如何做到透明？</strong>
+          <div>平台展示服务内容明细与参考价区间，后续沟通产生的定制价格将以清单形式确认。</div>
+        </div>
+        <div class="item">
+          <strong>论坛发帖规则是什么？</strong>
+          <div>尊重事实与他人，禁止广告与人身攻击；涉及传统礼俗的讨论请保持客观与尊重。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>联系客服</h2>
+      <div class="card">
+        <div>电话：<a href="tel:027-00000000">027-00000000</a></div>
+        <div>在线咨询：<a href="forum.html">进入论坛</a> 或 通过“一键咨询”联系服务商</div>
+        <div>服务时间：工作日 9:00-18:00</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> 武汉孔望知家礼联科技有限公司</div>
+      <div class="footer-links">
+        <a href="help.html">帮助中心</a>
+        <a href="vendor.html">服务商入驻</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/ui.js"></script>
+  <script>
+    UI.onReady(function(){
+      var yearEl = document.getElementById('year');
+      if(yearEl){ yearEl.textContent = new Date().getFullYear(); }
+    });
+  </script>
+</body>
+</html>
+
+
